@@ -1,1 +1,3 @@
 Welcome to the squishy-ware wiki!
+
+SquishyWare is an app that allows developers to connect to one another. It provides a number of features which will be elaborated later.
